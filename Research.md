@@ -1,0 +1,1 @@
+Looking at references from shows, video games, and other sources has helped me develop my theme and overall concept that I would like to develop for ym level as shown below. 
