@@ -3,10 +3,12 @@ Here I have added possible areas for Heaven's Defense. As well as a layout for t
 
 
 
-![image](https://github.com/user-attachments/assets/f74b02ab-16b6-4e69-aaa5-fe4402b7949c)
+
 
 
 # 1. Gates of Heaven 
+![image](https://github.com/user-attachments/assets/f74b02ab-16b6-4e69-aaa5-fe4402b7949c)
+
 **Narrative:** Giant golden gates with one of them wide up and destroyed, instead of a shiny gold its now dull. In the distance the destruction of the rest of the Heavens can be seen.
 
 **Gameplay:** Start off with just one enemy for the player to easily finish off before finding a weapon for the rest of their journey. 
