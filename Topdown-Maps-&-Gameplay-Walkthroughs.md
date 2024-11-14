@@ -1,6 +1,7 @@
 # Chapel 
 
-![chapel_topdown](https://github.com/user-attachments/assets/43e4196d-6ccf-4ce7-9a1a-b2a4983f9b98)
+![chapeltopdown](https://github.com/user-attachments/assets/e0d13253-e34a-4f21-95ca-f2b539fc547a)
+
 
 1) Player enters the chapel, no enemy encounters, allowing player to investigate lower area such as the statue seeing a locked area behind the statue. Also checking pews and seeing shotgun ammo and nailgun ammo in another pew.
 
@@ -22,12 +23,12 @@
 
 # The Tower 
 
-![tower_topdown](https://github.com/user-attachments/assets/d1172b1f-60ed-4529-9dfa-198c335977b5)
+![towertopdown](https://github.com/user-attachments/assets/59ab301f-0d52-4caf-b6db-561fd14b8a33)
 
 
-1) Player enters the tower, and is immediately met with a grunt and a rottweiler. 
+1) Player enters the tower and is immediately met with a grunt and a rottweiler. 
 
-2) After defeating two enemies, player can looking up to see a spiral of stairs and floors, needing to reach the top. 
+2) After defeating two enemies, player can look up to see a spiral of stairs and floors, needing to reach the top. 
 
 3) Further investigating, the player sees a switch and upon pressing it, a door unlocks and they can proceed.
 
